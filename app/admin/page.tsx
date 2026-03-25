@@ -61,7 +61,7 @@ export default async function AdminIndexPage() {
             Reports
           </Link>
           <Link
-            href="/admin/charities"
+            href="/charities"
             className="rounded-xl border border-white/20 px-4 py-3 font-semibold"
           >
             Manage Charities
